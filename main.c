@@ -9,14 +9,6 @@ void inc_vec(void* elem) {
 void func(void);
 
 int main() {
-    
-    /*
-   //   seg. fault przy wywołaniu tych f-cji 
-    test_reserve();
-
-    test_resize();
-   */ 
-    
      
     vector_t obj;
     int arr[] = {1, 2, 3, 4, 5, 6, 7, 8};
